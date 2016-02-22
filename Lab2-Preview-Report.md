@@ -16,8 +16,10 @@
 ### OS kernel and file system
 * 	**Introduction**
 
-    首先將所需的檔案下載和解壓縮到 SD卡裡，這個過程需要事先將 SD卡分割成適當的區域，包括kernel和rootfs的區域，然後將檔案放到相對應的區域。接著則將 SD卡插回板子上，在按下 reset鍵，看看板子是否可以成功開機。
+    首先將所需的檔案下載和解壓縮到 SD卡裡，這個過程需要事先將 SD卡分割成適當的區域，包括kernel和rootfs的區域，然後將檔案放到相對應的區域。接著則將 SD卡插回板子上，在按下 reset鍵，看看板子是否可以成功開機。而最後就可以設定板子的IP和gateway以及check是否連線成功了。
 
 * 	**Related parts of our lab**
+
+    
 
 * 	**Questions about the topic or our lab**
