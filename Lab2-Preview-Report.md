@@ -9,17 +9,24 @@
 
 * 	**Related parts of our lab**
 
-    因為在之後的實驗都需要用到Nitrogen6X，因此如何開機是我們應該要有的最重要的基本功。
+    因為在之後的實驗都需要用到Nitrogen6X，因此如何將Linux嵌入Nitrogen6X是我們應該要有的最重要的基本功。
 
 * 	**Questions about the topic or our lab**
+
+    目前沒有問題。
 
 ### OS kernel and file system
 * 	**Introduction**
 
+    OS kernel為作業系統的核心，用來管理硬體資源，像是CPU或是memory等等。 而file system則是負責控制檔案資料或是一些程式的存取等等。
+
+    接著我們就把kernel還有rootfs放到 SD卡裡，然後以此去為板子開機。
     首先將所需的檔案下載和解壓縮到 SD卡裡，這個過程需要事先將 SD卡分割成適當的區域，包括kernel和rootfs的區域，然後將檔案放到相對應的區域。接著則將 SD卡插回板子上，在按下 reset鍵，看看板子是否可以成功開機。而最後就可以設定板子的IP和gateway以及check是否連線成功了。
 
 * 	**Related parts of our lab**
 
-    
+    因為我們之後的實驗都需要用到這塊板子，因此了解這個技巧可以幫助我們學會如何操控這塊板子。
 
 * 	**Questions about the topic or our lab**
+
+    目前沒有問題。
