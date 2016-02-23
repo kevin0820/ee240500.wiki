@@ -18,9 +18,9 @@
 ### OS kernel and file system
 * 	**Introduction**
 
-    OS kernel為作業系統的核心，用來管理硬體資源，像是CPU或是memory等等。這有點像人的大腦。 
+    **OS kernel**為作業系統的核心，用來管理硬體資源或是驅動一些程式等等。這有點像人的大腦，因此它是整個系統的核心。 
 
-    file system則是負責控制檔案資料或是一些程式的存取等等。有了file system可以使得我們在查找一些檔案資料時變得更容易。
+    **file system**則是負責控制檔案資料或是一些程式的存取等等。有了file system可以使得我們在尋找一些檔案資料時變得更容易。
 
 
 * 	**Related parts of our lab**
@@ -29,4 +29,4 @@
 
 * 	**Questions about the topic or our lab**
 
-    目前沒有問題。
+    kernel和file system它背後的基本架構是什麼?它們之間的關係又是如何?
