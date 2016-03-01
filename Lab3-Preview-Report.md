@@ -18,11 +18,11 @@
 ### CMake
 * **Introduction**  
 
-
+    CMake(cross platform make的縮寫)是一個跨平台自動化的建構系統。他並不直接建構出終端的軟體，而是依照平台和編譯器所產生的標準建構檔，然後再依照一般的建置方式使用。而可以支援多種不同的平台與編譯器則是它的重要特色。
 
 * **Related parts of our lab**  
 
-
+    這個lab我們要做一個新的root file system，使它包含 OpenCV，並將這個新的file system放到板子上執行。而我們即是用CMake將 OpenCV設置成auto cross-compile。
 
 * **Questions about the topic or our lab**
 
