@@ -13,7 +13,7 @@
  
 * **Questions about the topic or our lab**
 
-   
+    $PRJROOT和$PRJSRC的用意是什麼?
 
 ### CMake
 * **Introduction**  
