@@ -8,7 +8,7 @@
  
 * **Related parts of our lab**  
 
-    這個lab我們首先要安裝一個NFS的伺服器，然後就使用NFS上的directory來當作是Nitrogen6X的root file system。
+    這個lab我們首先要安裝一個NFS的伺服器，然後使用NFS上的directory來當作是Nitrogen6X的root file system，接著用這個rootfs去做開機的動作。
  
 * **Questions about the topic or our lab**
 
