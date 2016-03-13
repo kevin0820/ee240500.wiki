@@ -9,7 +9,7 @@
 
 * **Related parts of our lab**  
 
-
+    這個lab使用三軸Accelerometers來獲取外界的數據。過程包括因為之後我們需要使用到html的檔案，因此我們必須先在板子上安裝httpd server。接下來這是用板子連接Accelerometers，然後藉由板子來讀取Accelerometers的資料，包括x、y、z軸的加速資料以及對於z軸的傾斜角度等等。除此之外，這個lab也介紹了如何使用瀏覽器來觀測Accelerometers所收集到的數據。
 
 * **Questions about the topic or our lab**
 
@@ -37,4 +37,3 @@
 
 
 * **Questions about the topic or our lab**
-
