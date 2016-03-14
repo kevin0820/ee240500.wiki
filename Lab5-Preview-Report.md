@@ -5,7 +5,7 @@
 ### Accelerometers
 * **Introduction**  
 
-
+    Accelerometers是用來測量加速度的裝置，相對於遠距離的感應測量裝置，Accelerometers的測量主要是根據儀器的自身運動來得到最後的觀測數據。其應用包刮用於現代汽車的安全氣囊系統上，藉由偵測碰撞發生時車輛突然的減速度，作為是否要啟動安全氣囊的依據。
 
 * **Related parts of our lab**  
 
