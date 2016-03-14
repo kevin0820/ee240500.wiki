@@ -5,7 +5,7 @@
 ### Accelerometers
 * **Introduction**  
 
-    Accelerometers是用來測量加速度的裝置，相對於遠距離的感應測量裝置，Accelerometers的測量主要是根據儀器的自身運動來得到最後的觀測數據。其應用包刮用於現代汽車的安全氣囊系統上，藉由偵測碰撞發生時車輛突然的減速度，作為是否要啟動安全氣囊的依據。
+    Accelerometers是用來測量加速度的裝置，相對於遠距離的感應測量裝置，Accelerometers的測量主要是根據儀器的自身運動來得到最後的觀測數據。其應用包刮用於現代汽車的安全氣囊系統上，藉由偵測碰撞發生時車輛突然的減速度，作為是否要啟動安全氣囊的依據。除此之外，最近也有研究認為Accelerometers也可以運用在定位方面，藉由它檢測到的資料數據來判斷所在的正確位置。
 
 * **Related parts of our lab**  
 
@@ -13,7 +13,7 @@
 
 * **Questions about the topic or our lab**
 
-
+    目前沒有問題。
 
 ### Web framework like ruby on rails, django, etc.
 * **Introduction**  
@@ -37,3 +37,5 @@
     這個lab我們使用了kl25_sensors.c這個程式來擷取accelerometers所偵測到的資料，並且使用sensors-RGraph.html這個javascript來顯示出動態的圖表。過程中包括下載一個資料夾(包含kl25_sensors.c、sensors-RGraph.html以及用來顯示圖表的library)，接著重新compile kernel然後用這個新的kernel去幫板子開機，然後就可以連接accelerometers與板子，並且cross-compile kl25_sensors.c到板子上，如此只要執行kl25_sensors.c，就可以看到accelerometers所偵測到的資料了。而要將accelerometers所偵測到的資料以圖表的方式顯示出來則是要藉由Firefox伺服器來開啟URL，這個時候就需要靠sensors-RGraph.html來載入圖表資料。
 
 * **Questions about the topic or our lab**
+
+    目前沒有問題。
