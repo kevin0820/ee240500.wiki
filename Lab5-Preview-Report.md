@@ -34,7 +34,7 @@
 
 * **Related parts of our lab**  
 
-    這個lab我們使用了kl25_sensors.c這個程式來擷取accelerometers所偵測到的資料，並且使用sensors-RGraph.html這個javascript來顯示出動態的圖表。過程中包括下載一個資料夾(包含kl25_sensors.c、sensors-RGraph.html以及用來顯示圖表的library)，接著重新compile kernel然後用這個新的kernel去幫板子開機，然後就可以連接accelerometers與板子，並且cross-compile kl25_sensors.c到板子上，如此只要執行kl25_sensors.c，就可以看到accelerometers所偵測到的資料了。而要將accelerometers所偵測到的資料以圖表的方式顯示出來則是要藉由Firefox伺服器來開啟URL，這個時候就需要靠sensors-RGraph.html來載入圖表資料。
+    這個lab我們使用了kl25_sensors.c這個程式來擷取accelerometers所偵測到的資料，並且使用sensors-RGraph.html這個javascript來顯示出動態的圖表。過程包括下載一個資料夾(包含kl25_sensors.c、sensors-RGraph.html以及用來顯示圖表的library)，接著重新compile kernel然後用這個新的kernel去幫板子開機，然後就可以連接accelerometers與板子，並且cross-compile kl25_sensors.c到板子上，如此只要執行kl25_sensors.c，就可以看到accelerometers所偵測到的資料了。而要將accelerometers所偵測到的資料以圖表的方式顯示出來則是要藉由Firefox伺服器來開啟URL，這個時候就需要靠sensors-RGraph.html來載入圖表資料，在這之前必須先在板子上安裝httpd server，因此我們應該要對Web Framework有所了解。
 
 * **Questions about the topic or our lab**
 
