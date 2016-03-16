@@ -1,4 +1,3 @@
-# Lab1 Preview Report 
 ### Topics
 * Root file system build tools 
 
