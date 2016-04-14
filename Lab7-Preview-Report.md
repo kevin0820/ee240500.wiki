@@ -1,6 +1,6 @@
 ### Topics
-* Introduce Ubuntu, a Linux OS 
-* Introduce GCC toolchain 
+* Source code debugger 
+* System emulator (e.g., QEMU) 
 
 ### Source code debugger
 * **Introduction**  
