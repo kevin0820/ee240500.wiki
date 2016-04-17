@@ -22,13 +22,16 @@
 ### System emulator (e.g., QEMU)
 * **Introduction**  
 
+    模擬器，是一種模擬軟體，可以模擬硬體處理器的功能和指令系統的程式，使得電腦或者其他多媒體平台(Ex:手機)能夠執行其他平台上的軟體。以下簡單介紹QEMU:
+    * QEMU是一個open-source 的模擬器，他可以於一個機器(Ex:PC)中模擬執行目的是產生用於在不同機器(Ex: ARM board)下執行的程式碼，以此模擬板子跑程式的內容，進而進行debug，這對於程式開發者在硬體不在身邊情快下的程式開發很有幫助。
 
 
 * **Related parts of our lab**  
 
-
+    這個lab我們使用根據QEMU所建置的平台為程式(helloworld.c)進行debug。其步驟包括在電腦上cross-compile程式(helloworld.c)，然後把它複製到tftp server的下載目錄裡，接著建置和開啟QEMU、 gdbserver，之後再連結電腦上的gdb和QEMU的gdbserver，接著我們就可以對程式進行debug了。
 
 * **Questions about the topic or our lab**
 
+    目前沒有問題。
 
     
