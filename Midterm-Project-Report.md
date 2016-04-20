@@ -8,14 +8,42 @@
 
 ### 三、程式碼	
 
- * **HTML**
+  **HTML**
 
+這部分的程式碼我主要是沿用lab5所提供的範例，包括如何從kl25_sensors.c讀取三軸加速器的加速度和位移資料，然後再依據自己所要設計的功能再做延伸。
+
+接著我使用了以下的程式碼來根據所讀取到的位移資料，繪製模擬車子的停車路徑，並顯示目前車子的位置與停車狀況(當停入停車格時顯示Well，否則顯示Not)。
+
+    <body>
+    <p> parking location(blue):</p>
+    <p> x-position 170.00~230.00</p>
+    <p> y-position 170.00~220.00</p>
+    <p> car(red):</p>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    </body>
+    <script>
+    document.getElementById("demo").innerHTML ="x-position " +posx+ "~" +(50+posx)+ "\n";
+    document.getElementById("demo1").innerHTML ="y-position " +posy+ "~" +(40+posy)+ "\n";
+    if((posx>170&&posx<180)&&(posy>170&&posy<180)) {
+       document.getElementById("demo2").innerHTML ="parking condition:Well";
+    }
+    else {
+       document.getElementById("demo2").innerHTML ="parking condition:Not";
+    } 
+    elem = document.getElementById("car");
+    elem.style.top = posx + 'px'; 
+    elem.style.left = posy + 'px';
+    </script>
     
 
 
 ### 四、	遇到的問題
 
-在整個設計的過程中，我遇到的困難包括網頁的模擬畫面會一直lag，欲解決這個問題我調整了讀寫xdata的頻率，如此一來就可以大幅改善網頁會一直lag的問題了。
+在整個設計的過程中，我遇到的困難包括:
+
+1. 網頁的模擬畫面會一直lag，欲解決這個問題我調整了讀寫xdata的頻率，如此一來就可以大幅改善網頁會一直lag的問題了。
 
 ### 五、	心得
 
