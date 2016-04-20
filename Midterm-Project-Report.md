@@ -8,15 +8,15 @@
 
 ### 三、程式碼
 
-這次的期中project主要是由*kl25_sensors.c*與*sensors-RGraph_midterm1*這兩個code所完成的，code的完整檔案已上傳至Github上了。以下就code內容作簡單介紹:	
+這次的期中project主要是由*kl25_sensors_midterm.c*與*sensors-RGraph_midterm1*這兩個code所完成的，code的完整檔案已上傳至Github上了。以下就code內容作簡單介紹:	
 
-  ***kl25_sensors.c***
+  ***kl25_sensors_midterm.c***
 
 這部分的程式碼我主要是沿用lab5所提供的範例，包括如何讀取三軸加速器的加速度資料，然後再將這些資料傳進來。
 
   ***sensors-RGraph_midterm1***
 
-這部分的程式碼我主要是沿用lab5所提供的範例，包括如何從kl25_sensors.c讀取三軸加速器的加速度和位移資料，然後再依據自己所要設計的功能再做延伸。
+這部分的程式碼我主要是沿用lab5所提供的範例，包括如何從kl25_sensors_midterm.c讀取三軸加速器的加速度和位移資料，然後再依據自己所要設計的功能再做延伸。
 
 首先我使用了以下的code來繪製停車場與停車場內的停車格，並顯示停車格的位置:
     
