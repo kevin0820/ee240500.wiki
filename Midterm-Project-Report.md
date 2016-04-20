@@ -4,20 +4,36 @@
 
 ### 二、	功能
 
-利用三軸加速器手動控制車子，使其停在已經畫好的停車格裡，而整個停車的模擬過程則顯示於網頁上。其中三軸加速器的傾斜方向控制車子的前進、後退、左轉以及右轉，而傾斜的角度則控制車子的速度，角度越大則速度越快。接著可以將剛才的停車路徑記錄下來，這時只要按下replay的按鈕，網頁畫面就會自動地依照停車路徑重新跑一次停車的整個過程。
+利用三軸加速器手動控制車子，使其停在已經畫好的停車格裡，而整個停車的模擬過程則顯示於網頁上。其中三軸加速器的傾斜方向控制車子的前進、後退、左轉以及右轉，而傾斜的角度則控制車子的速度，角度越大則速度越快。接著可以將剛才的停車路徑記錄下來，這時只要按下replay的按鈕，網頁畫面就會自動地依照這個停車路徑重新跑一次停車的整個過程。
 
 ### 三、程式碼	
+
+  **kl25_sensors.c**
+
+這部分的程式碼我主要是沿用lab5所提供的範例，包括如何讀取三軸加速器的加速度資料，然後再依據自己所要設計的功能再做延伸。
+
+
 
   **HTML**
 
 這部分的程式碼我主要是沿用lab5所提供的範例，包括如何從kl25_sensors.c讀取三軸加速器的加速度和位移資料，然後再依據自己所要設計的功能再做延伸。
 
-接著我使用了以下的程式碼來根據所讀取到的位移資料，繪製模擬車子的停車路徑，並顯示目前車子的位置與停車狀況(當停入停車格時顯示Well，否則顯示Not)。
-
+首先我使用了以下的code來繪製停車場與停車場內的停車格，並顯示停車格的位置:
+    
     <body>
     <p> parking location(blue):</p>
     <p> x-position 170.00~230.00</p>
     <p> y-position 170.00~220.00</p>
+    <div id ="container">
+    <canvas id="myCanvas" width="400" height="400" style="border:5px solid #d3d3d3;"></canvas>
+    <div id ="parking_location"></div>
+    <div id ="car"></div>
+    </div>
+    </body>
+
+接著我使用了以下的code來根據所讀取到的位移資料，繪製模擬車子的停車路徑，並顯示目前車子的位置與停車狀況(當停入停車格時顯示Well，否則顯示Not)。
+
+    <body>
     <p> car(red):</p>
     <p id="demo"></p>
     <p id="demo1"></p>
@@ -37,7 +53,50 @@
     elem.style.left = posy + 'px';
     </script>
     
+最後則是設計一個功能可以將剛才的停車路徑記錄下來，此時只要按下replay的按鈕，網頁畫面就會自動地依照這個停車路徑重新跑一次停車的整個過程。我使用了以下的code來達成此目的:
 
+    <body>
+    <p><br><br>
+    Click the button to replay the parking way
+    <button onclick="myMove()">Replay</button>
+    </p>
+    <p> car(red):</p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+    </body>
+    
+    <script>
+    var re_elem = document.getElementById("re_car");
+    re_elem.style.top = re_posx + 'px'; 
+    re_elem.style.left = re_posy + 'px';
+    document.getElementById("demo3").innerHTML ="x-position " +re_posx+ "~" +(50+re_posx)+ "\n";
+    document.getElementById("demo4").innerHTML ="y-position " +re_posy+ "~" +(40+re_posy)+ "\n";
+    if(replay_condition==1){
+       document.getElementById("demo5").innerHTML ="replay condition:Finish";
+    }
+    else{
+       document.getElementById("demo5").innerHTML ="replay condition:Not";
+    }
+
+    function myMove() {   
+      var a = 0;
+      var re_elem ;
+      var id = setInterval(frame, 20);
+      function frame() {
+        if(re_posx==posx){
+           clearInterval(id);
+           replay_condition=1;
+        }
+        else{
+          a++;   
+          re_posx=d4[a];
+          re_posy=d5[a];
+          replay_condition=0;
+        } 
+      }
+    }
+    </script>
 
 ### 四、	遇到的問題
 
