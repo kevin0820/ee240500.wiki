@@ -11,11 +11,11 @@
 
 * **Related parts of our lab**  
 
-
+    這次的lab我們會使用到scull driver，包括在PC上compile scull driver以及在Nitrogen6X板子上測試driver。而scull driver為character device，其作用為讓使用者可把一塊記憶區當成字元裝置來使用，也就是他所驅動的目標裝置是一塊記憶區。此外，它也不需依賴任何的特殊硬體，只要有linux平台就可以編譯和執行了。
 
 * **Questions about the topic or our lab**
 
- 
+    目前沒有問題。 
 
 ### GPIO and I2C
 * **Introduction**  
