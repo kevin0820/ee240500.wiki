@@ -8,7 +8,7 @@
 
 * **Related parts of our lab**  
 
-    這次我們的lab使用了Parallax Propeller這個microcontroller(使用的板子為Propeller BOE )，而我們使用了Propeller C這個程式語言來幫助我們操作，而這個程式語言和C語言類似，只是它有幾個libraries可以讓我們用來控制連接的硬體零件，像是LED或是pushbuttons的控制等等。
+    這次我們的lab使用了Parallax Propeller這個microcontroller(使用的板子為Propeller BOE )，而我們使用了Propeller C這個程式語言來幫助我們操作，而這個程式語言和C語言類似，只是它有幾個libraries可以讓我們用來控制連接的硬體零件，像是LED、Pushbuttons以及Piezo Beep的控制等等。這對我們之後的lab以及final project非常重要。
   
 * **Questions about the topic or our lab**
 
