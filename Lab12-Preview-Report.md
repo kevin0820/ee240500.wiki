@@ -5,7 +5,7 @@
 ### OpenCV or image processing libraries
 * **Introduction**  
 
-
+    OpenCV為Open Source Computer Vision Library的簡稱，是一個跨平台的電腦視覺庫。它在影像處理這方面的應用十分廣泛，包括可以讀取儲存圖片、視訊，做矩陣運算、統計、影像處理等，也可以用在物體追蹤、人臉辨識、傅立葉轉換、紋理分析、動態視訊等等的影像處理。而OpenCV目前支援多種語言，像是C、C++、Java以及Python等等。
  
 * **Related parts of our lab**  
 
@@ -13,12 +13,12 @@
 
 * **Questions about the topic or our lab**
 
-  
+    目前沒有問題。  
 
 ### QT or GUI framework
 * **Introduction**  
 
-
+ *   Qt是一個跨平台的C++應用程式開發框架。廣泛用於開發GUI程式，這種情況下又被稱為部件工具箱。但它也可使用於開發非GUI程式，像是控制台工具和伺服器等等。Qt經過多年發展，除了擁有了完善的C++圖形函式庫之外，近年來的版本也逐漸整合了資料庫、OpenGL函式庫、多媒體函式庫、網路、指令碼函式庫、XML函式庫、WebKit函式庫等等，而其核心函式庫也加入了行程間通信、多執行緒等模組，也因此豐富了Qt開發大規模複雜跨平台應用程式的能力。
 
 * **Related parts of our lab**  
 
@@ -26,5 +26,5 @@
 
 * **Questions about the topic or our lab**
 
-
+    目前沒有問題。
  
