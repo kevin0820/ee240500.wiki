@@ -9,7 +9,7 @@
  
 * **Related parts of our lab**  
 
-
+    這個lab我們會練習搭配攝影機並使用OpenCV來做一些影像的辨識處理，內容包括人臉辨識以及解碼QRcode。
 
 * **Questions about the topic or our lab**
 
@@ -24,7 +24,7 @@
 
 * **Related parts of our lab**  
 
-
+    這個lab我們會使用Qt來協助我們操作OpenCV，因此熟悉Qt的programming 程序將有助於我們使用OpenCV做一些影像的辨識處理。
 
 * **Questions about the topic or our lab**
 
