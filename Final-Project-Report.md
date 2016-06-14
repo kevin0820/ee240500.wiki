@@ -8,7 +8,49 @@
 
 ### 三、實作過程
 
+這次的期中project主要是由XBee_test.c與XBee_Servos.c這兩個code所完成的，code的完整檔案已上傳至Github上。
 
+XBee_test.c
+
+這部分的程式碼我主要是沿用lab11所提供的範例，包括如何將command藉由XBee傳至車子。除此之外，
+
+    printf("a.buy something \n");
+    if (command != 'a'){
+        printf("b.pay the bill \n");
+        printf("c.finishing \n");
+    }   
+    if (command == 'a') {
+        printf("1.water \n");
+        printf("2.produce 2 \n");
+    }
+    printf("Enter command ('q' to exit): ");
+    command = getchar();
+    clean_buffer();
+    if (command == 'q') {
+        printf ("Bye!\n");
+        break;
+    }
+    printf("Your choice:");                
+    switch (command){
+        case 'a':
+           printf("buy something \n");
+           break;
+        case '1':
+           printf("buy water \n");
+           break;
+        case '2':
+           printf("buy product 2\n");
+           break;
+        case 'b':
+           printf("go to pay the billq\n");
+           break;
+        case 'c':
+           printf("shopping finishing\n");
+           break;
+        default:
+           printf("Invalid Command\n");
+	   break;         
+    }
 
 
 
